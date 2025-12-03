@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kinene Tours & Travel</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        body { color: #333; line-height: 1.6; }
+        .container { width: 90%; max-width: 1200px; margin: auto; padding: 0 15px; }
+        
+        header { background: #2c3e50; color: white; padding: 1rem 0; }
+        .header-content { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.8rem; font-weight: bold; color: #3498db; }
+        nav ul { display: flex; list-style: none; }
+        nav li { margin-left: 1.5rem; }
+        nav a { color: white; text-decoration: none; transition: color 0.3s; }
+        nav a:hover { color: #3498db; }
+        .menu-btn { display: none; font-size: 1.5rem; cursor: pointer; }
+        
+        .hero { background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1469474968028-56623f02e42e?ixlib=rb-1.2.1&auto=format&fit=crop&w=1200&q=80') center/cover; color: white; text-align: center; padding: 4rem 1rem; }
+        .hero h1 { font-size: 2.5rem; margin-bottom: 1rem; }
+        .hero p { font-size: 1.2rem; max-width: 700px; margin: 0 auto 2rem; }
+        .btn { display: inline-block; background: #3498db; color: white; padding: 0.8rem 1.8rem; border-radius: 4px; text-decoration: none; transition: background 0.3s; }
+        .btn:hover { background: #2980b9; }
+        
+        .section { padding: 3rem 0; }
+        .section-title { text-align: center; margin-bottom: 2rem; }
+        .section-title h2 { font-size: 2rem; color: #2c3e50; position: relative; display: inline-block; }
+        .section-title h2::after { content: ''; position: absolute; width: 60px; height: 3px; background: #3498db; bottom: -10px; left: 50%; transform: translateX(-50%); }
+        
+        .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
+        .service { text-align: center; padding: 2rem; background: #f8f9fa; border-radius: 8px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        .service i { font-size: 2.5rem; color: #3498db; margin-bottom: 1rem; }
+        
+        .destinations { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+        .destination { background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        .destination-img { height: 200px; background: #ddd; }
+        .destination-content { padding: 1.5rem; }
+        .price { color: #e74c3c; font-weight: bold; font-size: 1.2rem; margin-top: 0.5rem; }
+        
+        .contact-form { max-width: 600px; margin: 0 auto; }
+        .contact-form input, .contact-form textarea { width: 100%; padding: 0.8rem; margin-bottom: 1rem; border: 1px solid #ddd; border-radius: 4px; }
+        .contact-form textarea { height: 150px; }
+        
+        footer { background: #2c3e50; color: white; padding: 3rem 0 1rem; text-align: center; }
+        .footer-content { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-bottom: 2rem; }
+        .footer-logo { font-size: 1.8rem; font-weight: bold; color: #3498db; margin-bottom: 1rem; }
+        .footer-info { border-top: 1px solid rgba(255,255,255,0.1); padding-top: 1rem; margin-top: 1rem; }
+        
+        @media (max-width: 768px) {
+            .menu-btn { display: block; }
+            nav { position: fixed; top: 70px; left: 0; width: 100%; background: #2c3e50; padding: 1rem; display: none; }
+            nav.active { display: block; }
+            nav ul { flex-direction: column; }
+            nav li { margin: 0.5rem 0; }
+            .hero h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <div class="logo">Kinene Tours</div>
+            <div class="menu-btn">☰</div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#destinations">Destinations</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="container">
+            <h1>Discover Amazing Destinations</h1>
+            <p>Professional travel services to the world's most beautiful locations. Customized tours for every budget.</p>
+            <a href="#destinations" class="btn">Explore Tours</a>
+        </div>
+    </section>
+
+    <section class="section" id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Services</h2>
+                <p>Comprehensive travel solutions</p>
+            </div>
+            <div class="services">
+                <div class="service">
+                    <i>✈️</i>
+                    <h3>Flight Booking</h3>
+                    <p>Best deals on domestic and international flights</p>
+                </div>
+                <div class="service">
+                    <i>🏨</i>
+                    <h3>Hotel Reservations</h3>
+                    <p>Luxury and budget accommodations worldwide</p>
+                </div>
+                <div class="service">
+                    <i>🧳</i>
+                    <h3>Tour Packages</h3>
+                    <p>Customized tours for individuals and groups</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="destinations" style="background:#f8f9fa">
+        <div class="container">
+            <div class="section-title">
+                <h2>Popular Destinations</h2>
+                <p>Top-rated travel locations</p>
+            </div>
+            <div class="destinations">
+                <div class="destination">
+                    <div class="destination-img" style="background:linear-gradient(rgba(0,0,0,0.3),rgba(0,0,0,0.3)),url('https://images.unsplash.com/photo-1516483638261-f4dbaf036963?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80') center/cover"></div>
+                    <div class="destination-content">
+                        <h3>Serengeti Safari</h3>
+                        <p>Experience wildlife migration in Tanzania's most famous national park</p>
+                        <div class="price">From $1,200</div>
+                    </div>
+                </div>
+                <div class="destination">
+                    <div class="destination-img" style="background:linear-gradient(rgba(0,0,0,0.3),rgba(0,0,0,0.3)),url('https://images.unsplash.com/photo-1536152470836-b943b246224c?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80') center/cover"></div>
+                    <div class="destination-content">
+                        <h3>Zanzibar Beaches</h3>
+                        <p>Relax on pristine white sandy beaches with crystal clear waters</p>
+                        <div class="price">From $850</div>
+                    </div>
+                </div>
+                <div class="destination">
+                    <div class="destination-img" style="background:linear-gradient(rgba(0,0,0,0.3),rgba(0,0,0,0.3)),url('https://images.unsplash.com/photo-1523800503107-5bc3ba2a6f81?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80') center/cover"></div>
+                    <div class="destination-content">
+                        <h3>Murchison Falls</h3>
+                        <p>Witness the mighty Nile River plunging through a narrow gorge</p>
+                        <div class="price">From $950</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact Us</h2>
+                <p>Plan your next adventure</p>
+            </div>
+            <div class="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" required></textarea>
+                <button class="btn" style="width:100%">Send Message</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <div class="footer-logo">Kinene Tours</div>
+                    <p>Creating unforgettable travel experiences since 2010</p>
+                </div>
+                <div>
+                    <h3>Contact Info</h3>
+                    <p>Kampala Road, Kampala</p>
+                    <p>+256 712 345 678</p>
+                    <p>info@kinenetours.com</p>
+                </div>
+            </div>
+            <div class="footer-info">
+                <p>Name: Kinene Joseph</p>
+                <p>Registration Number: 2023-B071-22672</p>
+                <p>© 2025 Kinene Tours & Travel. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelector('.menu-btn').addEventListener('click', () => {
+            document.querySelector('nav').classList.toggle('active');
+        });
+        
+        document.querySelectorAll('nav a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.querySelector('nav').classList.remove('active');
+            });
+        });
+        
+        document.querySelector('.contact-form button').addEventListener('click', (e) => {
+            e.preventDefault();
+            alert('Thank you! We will contact you soon.');
+            document.querySelector('.contact-form').reset();
+        });
+    </script>
+</body>
+</html>
